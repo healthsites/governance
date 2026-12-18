@@ -1,0 +1,72 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reviewing the [governance charter](https://github.com/healthsites/governance/blob/main/CHARTER.md).
+        Please check whether the section you want to comment on already has a thread, and reply there if it does.
+        Do not include personal data, or details of facilities whose exposure could put people at risk. For anything sensitive, email sharehealthdata@healthsites.io.
+  - type: dropdown
+    id: section
+    attributes:
+      label: Which section are you commenting on?
+      options:
+        - "1. Purpose"
+        - "2. Scope"
+        - "3. Roles"
+        - "4. Authority matrix"
+        - "5. Lifecycle responsibilities"
+        - "6. CARE in practice"
+        - "7. Levels of access"
+        - "8. Decisions"
+        - "9. Corrections and grievances"
+        - "10. Privacy"
+        - "11. Agreements"
+        - "12. Review"
+        - "Open questions"
+        - "The charter as a whole"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of comment is this?
+      options:
+        - Question
+        - Concern
+        - Proposed change to the wording
+        - Support
+    validations:
+      required: true
+  - type: textarea
+    id: comment
+    attributes:
+      label: Your comment
+      description: What do you think, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: wording
+    attributes:
+      label: Proposed wording (optional)
+      description: If you suggest a change, write the new text here.
+  - type: dropdown
+    id: perspective
+    attributes:
+      label: Which perspective are you writing from? (optional)
+      options:
+        - Ministry of health or other government body
+        - Country data collaborative or local partner
+        - Community health worker network
+        - OpenStreetMap community
+        - Humanitarian or UN agency
+        - Research or academic
+        - Funder or investor
+        - Data user or API subscriber
+        - Other
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Before you post
+      options:
+        - label: My post contains no personal data and no sensitive facility locations.
+          required: true

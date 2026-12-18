@@ -1,0 +1,60 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Each country has one thread. Please check whether your country already has a thread, and reply there if it does.
+        Name organisations, not individuals. Do not include personal data, or details of facilities whose exposure could put people at risk. For anything sensitive, email sharehealthdata@healthsites.io.
+  - type: input
+    id: country
+    attributes:
+      label: Country
+      placeholder: For example, Senegal
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Where is the work now?
+      options:
+        - Interested in starting
+        - Planning a campaign
+        - Campaign under way
+        - Maintaining data after a campaign
+    validations:
+      required: true
+  - type: textarea
+    id: organisations
+    attributes:
+      label: Organisations involved
+      description: For example the ministry of health, the national statistics office, the local OpenStreetMap community, NGOs and universities.
+    validations:
+      required: true
+  - type: dropdown
+    id: ministry
+    attributes:
+      label: Is the ministry of health involved?
+      options:
+        - "Yes"
+        - Not yet
+        - Don't know
+    validations:
+      required: true
+  - type: textarea
+    id: priorities
+    attributes:
+      label: Priorities
+      description: Which regions, facility types or services matter most, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: support
+    attributes:
+      label: Support needed (optional)
+      description: For example training, field validation, funding or help with the ministry's facility list.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Before you post
+      options:
+        - label: My post contains no personal data and no sensitive facility locations.
+          required: true
