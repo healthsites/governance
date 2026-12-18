@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use or adapt this charter, please cite it as below."
+title: "Open governance charter for the healthsites.io facility data commons"
+version: "0.1.0"
+date-released: "2026-12-18"
+license: CC-BY-4.0
+repository-code: "https://github.com/healthsites/governance"
+url: "https://healthsites.io"
+abstract: >-
+  An open governance charter for the healthsites.io health facility data
+  commons, built with OpenStreetMap. It sets out roles, an authority matrix
+  for facility attributes, responsibilities across the data lifecycle,
+  commitments under the CARE principles, levels of access, decision rights,
+  and routes for corrections and grievances.
+authors:
+  - family-names: Herringer
+    given-names: Mark
+    orcid: "https://orcid.org/0000-0002-0605-8348"
+    affiliation: "Open Healthsite Consulting (healthsites.io)"
+  - name: "healthsites.io"
+keywords:
+  - data governance
+  - data commons
+  - health facilities
+  - OpenStreetMap
+  - CARE principles
+  - Digital Public Good
