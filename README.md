@@ -32,6 +32,8 @@ governance/
 ├── CITATION.cff         how to cite the charter
 ├── LICENSE              CC BY 4.0
 ├── agreements/          agreement templates (CC0)
+├── diagrams/            editable context diagram
+├── images/              designed version of the diagram
 └── decisions/           decision log and withholding log
 ```
 

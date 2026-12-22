@@ -4,50 +4,9 @@ healthsites.io helps the people who know health facilities best keep an open rec
 
 ![Diagram: how healthsites.io works today and where it invites alignment with Project Weave](images/context-diagram.png)
 
-<details>
-<summary>Text version of the diagram</summary>
+**Solid lines** are in place today. **Dashed lines** are proposed.
 
-```mermaid
-flowchart TB
-  subgraph TODAY["In place today"]
-    KNOW["<b>People who know facilities</b><br/>data stewards, mappers,<br/>health workers, ministries"]
-    OSM[("<b>OpenStreetMap</b><br/>the commons:<br/>open facility data, ODbL")]
-    HS["<b>healthsites.io</b><br/>a Digital Public Good,<br/>operated by Open<br/>Healthsite Consulting"]
-    USE["<b>People who use the data</b><br/>health, humanitarian<br/>and research teams"]
-    KNOW -->|"map and validate"| OSM
-    OSM -->|"facility data"| HS
-    HS -->|"API and downloads"| USE
-  end
-
-  subgraph INVITE["Proposed: the alignment we invite"]
-    CHARTER["<b>Governance charter</b><br/>draft, open for comment:<br/>who can vouch for what"]
-    REC["<b>Signed validation records</b><br/>who confirmed what,<br/>and when"]
-  end
-
-  subgraph WEAVE["Open trust protocols"]
-    PW["<b>Project Weave</b><br/>connects communities,<br/>builders and funders"]
-    DTG["<b>Decentralized Trust Graph</b><br/>protocols written by an<br/>open working group"]
-    PW -->|"puts to work"| DTG
-  end
-
-  KNOW -.->|"agree the rules"| CHARTER
-  CHARTER -.->|"sets who can sign"| REC
-  DTG -.->|"a way to sign"| REC
-  REC -.->|"show who vouched"| HS
-
-  classDef core fill:#ffd84a,stroke:#101418,stroke-width:2px,color:#101418
-  classDef plan fill:#ffffff,stroke:#101418,stroke-width:2px,stroke-dasharray:6 4,color:#101418
-  classDef base fill:#eef2f5,stroke:#3b4651,color:#101418
-  classDef group fill:none,stroke:#8a96a3
-  class TODAY,INVITE,WEAVE group
-  class HS core
-  class CHARTER,REC plan
-  class KNOW,OSM,USE,PW,DTG base
-```
-
-</details>
-
-**Solid lines** are in place today. **Dashed lines** are proposed and not yet built.
+**Use or improve this diagram:** the editable version is in [diagrams/context-diagram.md](diagrams/context-diagram.md).
 
 ## What healthsites.io does today
 
