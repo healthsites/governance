@@ -6,6 +6,10 @@ healthsites.io is a Digital Public Good that builds an open baseline of health f
 
 **Status:** Draft 0.1 is open for comment. The comment period runs for 30 days from the announcement in Discussions.
 
+## Start here
+
+- [CONTEXT.md](CONTEXT.md): one diagram of what healthsites.io does and where we invite alignment with Project Weave
+
 ## Read the charter
 
 - [CHARTER.md](CHARTER.md): the open governance charter, draft 0.1
@@ -21,6 +25,7 @@ healthsites.io is a Digital Public Good that builds an open baseline of health f
 ```
 governance/
 ├── README.md            this page
+├── CONTEXT.md           what healthsites.io does, in one diagram
 ├── CHARTER.md           the charter
 ├── CONTRIBUTING.md      how changes are proposed, discussed and agreed
 ├── CODE_OF_CONDUCT.md   how we expect people to take part
