@@ -160,7 +160,7 @@ The charter is reviewed every year by the partner council, and whenever a new co
 3. **Response times:** are 5 and 30 working days realistic with current capacity?
 4. **Campaign community access:** which organisations count, and for how long access lasts.
 5. **Derived products:** should products built on the data, such as a Location Validation Index, be open or part of the paid service?
-6. **Legal form:** should stewardship stay with Open Healthsite Consulting, or move over time to a foundation, data trust or cooperative, as the Health Data Governance Principles suggest?
+6. **Stewardship:** Open Healthsite Consulting is the legal entity that manages the healthsites.io Digital Public Good, and it drives data validation and supports local data stewards through [campaigns](https://campaigns.healthsites.io/). How should country partners share in guiding that work?
 7. **Validator identity:** how much of a validator's identity should signed validation records show?
 
 ---
