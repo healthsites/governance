@@ -2,6 +2,11 @@
 
 healthsites.io helps the people who know health facilities best keep an open record of them in OpenStreetMap. This page shows how that works today, and where we are inviting alignment with [Project Weave](https://projectweave.tech).
 
+![Diagram: how healthsites.io works today and where it invites alignment with Project Weave](images/context-diagram.png)
+
+<details>
+<summary>Text version of the diagram</summary>
+
 ```mermaid
 flowchart TB
   subgraph TODAY["In place today"]
@@ -39,6 +44,8 @@ flowchart TB
   class CHARTER,REC plan
   class KNOW,OSM,USE,PW,DTG base
 ```
+
+</details>
 
 **Solid lines** are in place today. **Dashed lines** are proposed and not yet built.
 
